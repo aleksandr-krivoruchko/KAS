@@ -1,6 +1,5 @@
 import {
   SlSocialLinkedin,
-  SlSocialInstagram,
   SlSocialFacebook,
   SlSocialGithub,
 } from 'react-icons/sl';
@@ -40,11 +39,6 @@ export const socialItems = [
     title: 'LinkedIn',
     href: 'https://www.linkedin.com/in/krivoruchko-aleksandr/',
     icon: <SlSocialLinkedin size={30} />,
-  },
-  {
-    title: 'Instagram',
-    href: 'https://www.instagram.com/',
-    icon: <SlSocialInstagram size={30} />,
   },
 ];
 

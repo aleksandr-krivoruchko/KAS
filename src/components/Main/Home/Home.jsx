@@ -26,7 +26,10 @@ export const Home = () => {
           JS, React and become part of a friendly and professional team
         </Text>
 
-        <a href="public/CV_Krivoruchko.pdf" download="CV_Krivoruchko.pdf">
+        <a
+          href={`${process.env.PUBLIC_URL}/CV_Krivoruchko.pdf`}
+          download="CV_Krivoruchko.pdf"
+        >
           <Button type="primary" text="CV" icon={<BiSolidDownload />} />
         </a>
         <a href="#about">
